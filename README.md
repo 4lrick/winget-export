@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <em><!-- LAST_UPDATE_START -->Package latest update: December 26, 2026 at 03:52 UTC<!-- LAST_UPDATE_END --></em>
+  <em><!-- LAST_UPDATE_START -->Package latest update: December 27, 2026 at 03:26 UTC<!-- LAST_UPDATE_END --></em>
 </p>
 
 <p align="center">
